@@ -16,11 +16,14 @@ int main() {
             factors++;
         }
     }
-    if (factors == 2)
+    if (factors == 2){
         printf("%d is Prime.\n", sum);
-    else if (factors > 2)
+    }
+    else if (factors > 2){
         printf("%d is Composite.\n", sum);
-    else
+    }
+    else{
         printf("%d is neither Prime nor Composite.\n", sum);
+    }
     return 0;
 }
