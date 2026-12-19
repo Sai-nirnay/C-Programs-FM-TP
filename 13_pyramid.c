@@ -4,14 +4,28 @@ int main() {
     int n;
     printf("Enter number of rows: ");
     scanf("%d", &n);
-    for (int i = 1; i <= n; i++) {
-        for (int space = 1; space <= n-i; space++) {
-            printf(" ");
+    if (n>=0) {
+        for (int i = 1; i <= n; i++) {
+            for (int space = 1; space <= n-i; space++) {
+                printf(" ");
+            }
+            for (int star = 1; star <= i ; star++) {
+                printf("* ");
+            }
+            printf("\n");
         }
-        for (int star = 1; star <= i ; star++) {
-            printf("* ");
+    }
+    else {
+        n = -n;
+        for (int i = n; i >= 1; i--) {
+            for (int space = 0; space < n - i; space++) {
+                printf(" ");
+            }
+            for (int star = i; star >= 1; star--) {
+                printf("* ");
+            }
+            printf("\n");
         }
-        printf("\n");
     }
 
     return 0;
